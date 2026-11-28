@@ -1,11 +1,8 @@
 # FHEM SwitchBot Meter Pro CO2
 
-An **unofficial, experimental FHEM user module** for reading the **SwitchBot Meter Pro CO2** over Bluetooth Low Energy (BLE) on Linux, including a Raspberry Pi 3B or Pi 4.
+An **unofficial, experimental FHEM user module** for reading the **SwitchBot Meter Pro CO2** over Bluetooth Low Energy (BLE) on Linux, including a Raspberry Pi 3B, Pi 4 or Pi 5.
 
 The module reads BLE manufacturer data through BlueZ (`bluetoothctl`) and updates FHEM readings directly. **No SwitchBot hub, cloud account, MQTT broker, Python service, or pairing is required.**
-
-> [!WARNING]
-> **Experimental / hardware testing required.** The module has not been verified with every BlueZ version or sensor firmware. It depends on the manufacturer-data output of `bluetoothctl info`, which can vary between environments.
 
 ## Features
 
