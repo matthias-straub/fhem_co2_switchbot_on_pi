@@ -123,7 +123,7 @@ Open the `FileLog_CO2` device in FHEM and create an SVG plot for the two reading
 ## How it works
 
 1. An FHEM timer triggers a worker via `BlockingCall`.
-2. The worker runs `/usr/bin/bluetoothctl --timeout 10 scan le`.
+2. The worker runs `/usr/bin/bluetoothctl --timeout 15 scan le`.
 3. It queries `bluetoothctl info <BLE_MAC>` and looks for SwitchBot manufacturer data (`0x0969`).
 4. It decodes CO2, temperature, humidity and, if present, RSSI.
 5. It updates the corresponding FHEM readings.
