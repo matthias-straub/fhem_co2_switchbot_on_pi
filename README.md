@@ -96,7 +96,7 @@ The module starts an initial scan shortly after the device is defined.
 | `set CO2 refresh` | Request an immediate scan, unless disabled or a scan is already running. |
 | `list CO2` | Show the device configuration and latest readings. |
 
-A scan runs for approximately **10 seconds**, with a **22-second worker timeout**. The scan runs in an FHEM background worker so it does not block the main FHEM event loop.
+A scan runs for approximately **15 seconds**, with a **22-second worker timeout**. The scan runs in an FHEM background worker so it does not block the main FHEM event loop.
 
 ## FHEM readings
 
