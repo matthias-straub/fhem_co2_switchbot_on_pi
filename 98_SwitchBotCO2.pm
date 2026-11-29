@@ -69,7 +69,7 @@ sub SwitchBotCO2_Update($) {
 sub SwitchBotCO2_Worker($) {
     my ($arg) = @_;
     my ($name, $mac) = split(/\|/, $arg, 2);
-    my $scan = qx(LC_ALL=C /usr/bin/bluetoothctl --timeout 10 scan le 2>&1);
+    my $scan = qx(LC_ALL=C /usr/bin/bluetoothctl --timeout 15 scan le 2>&1);
     my $info = qx(LC_ALL=C /usr/bin/bluetoothctl info $mac 2>&1);
     return "$name|ERR|No device data from bluetoothctl (check MAC, permissions and BlueZ)"
         if $info !~ /ManufacturerData Key:\s*0x0969/i;
